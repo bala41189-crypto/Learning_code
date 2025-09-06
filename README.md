@@ -1,4 +1,3 @@
-# Learning_code
 <h1 align="center">Hi 👋, I'm Balasubramaniam B</h1>
 <h3 align="center">A passionate frontend developer from India</h3>
 
